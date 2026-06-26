@@ -21,7 +21,7 @@ const DEFAULT_CONFIG: Config = {
   provider: "openai",
   providers: {
     openai: { model: "gpt-4o" },
-    anthropic: { model: "claude-sonnet-4-20250514" },
+    gemini: { model: "gemini-2.0-flash" },
   },
   maxTokens: 100000,
   maxToolOutputChars: 50000,

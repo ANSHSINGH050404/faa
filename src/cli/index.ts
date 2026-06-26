@@ -1,9 +1,11 @@
 import { loadConfig } from "../config";
+import { createProvider } from "../llm";
 import { startRepl } from "./repl";
 
 async function main() {
   const config = await loadConfig();
-  await startRepl(config);
+  const provider = createProvider(config);
+  await startRepl(config, provider);
 }
 
 main().catch((err) => {
